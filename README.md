@@ -1,5 +1,6 @@
 # Kawari
-## 注意：由于我对这个垃圾游戏失去了兴趣，所有的维护都已暂停
+## 该仓库已归档，不会再收到任何更新。
+## 白皮猪真是搞笑，天天抵制AI结果自己也喜欢写大便。
 
 My own fork of Kawari, warning: vibe code included.   
 If you don\'t like it, just leave, this is not for you.   
